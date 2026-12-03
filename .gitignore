@@ -1,0 +1,77 @@
+# LISTA DE PERMISSOES: tudo e ignorado, e so o que aparece com "!" abaixo vai para o repositorio.
+# Um arquivo novo na raiz ou em docs/ fica fora ate ser liberado aqui.
+/*
+
+# Raiz
+!/.gitignore
+!/.gitattributes
+!/.dockerignore
+!/Dockerfile
+!/vimrc
+!/LICENSE
+!/README.md
+!/andre_becker_PB_TP2.ipynb
+
+# Codigo, medicoes e imagens do relatorio
+!/src/
+!/resultados/
+!/evidencias/
+
+# De docs/, so a pagina do GitHub Pages
+!/docs/
+/docs/*
+!/docs/index.html
+!/docs/.nojekyll
+
+# ---------------------------------------------------------------- nunca, nem nas pastas liberadas
+# Texto bruto do terminal (usuario e nome da maquina) e execucoes avulsas
+/resultados/telas/
+/src/resultados/
+
+# Segredos e credenciais
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+.netrc
+.npmrc
+.pypirc
+
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Binarios compilados no container
+/src/ex01_pi
+/src/ex09_brilho
+*.o
+*.out
+
+# Documentos de entrega
+*.docx
+*.pdf
+*.zip
+
+# Editores, sistema e temporarios
+.*/
+*.swp
+*.swo
+*~
+~$*
+*.tmp
+*.bak
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store

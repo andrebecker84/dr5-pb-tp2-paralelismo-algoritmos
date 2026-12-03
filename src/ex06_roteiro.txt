@@ -1,0 +1,26 @@
+L
+C ex06_rousseau.txt,0
+L
+I 2
+(linha nova, inserida pelo editor)
+.
+L
+A 5
+(Jean-Jacques Rousseau)
+D 1,3,5
+L
+E 6,8
+E
+L
+I
+fim do texto
+.
+S resultados/ex06_texto.txt
+S resultados/ex06_trecho.txt,1,2
+C resultados/ex06_trecho.txt,0
+L 1,3
+L 4
+X 1
+E 9,12
+C nao_existe.txt
+F

@@ -1,0 +1,94 @@
+{
+  "arquivos": [
+    "relatorio_anual.pdf",
+    "foto_ferias.jpg",
+    "musica.mp3",
+    "virus.exe",
+    "video_aula.mp4",
+    "dataset.csv",
+    "instalador.deb",
+    "apresentacao.pptx",
+    "livro.epub",
+    "backup.zip"
+  ],
+  "total_s": 4.468588780000118,
+  "maior_s": 4.467208860915084,
+  "soma_s": 31.705659478036985,
+  "baixados": [
+    "relatorio_anual.pdf",
+    "foto_ferias.jpg",
+    "musica.mp3",
+    "video_aula.mp4",
+    "dataset.csv",
+    "instalador.deb",
+    "apresentacao.pptx",
+    "livro.epub",
+    "backup.zip"
+  ],
+  "falhas": [
+    "virus.exe"
+  ],
+  "python": "3.15.2",
+  "linha_do_tempo": [
+    {
+      "arquivo": "virus.exe",
+      "inicio_s": 0.00045784599979015184,
+      "fim_s": 1.0278508500000498,
+      "situacao": "bloqueado"
+    },
+    {
+      "arquivo": "livro.epub",
+      "inicio_s": 0.0005204129997764539,
+      "fim_s": 1.7818210820000786,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "instalador.deb",
+      "inicio_s": 0.000509155000145256,
+      "fim_s": 2.4097210069999164,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "backup.zip",
+      "inicio_s": 0.0005519090000234428,
+      "fim_s": 3.144932723999773,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "apresentacao.pptx",
+      "inicio_s": 0.0005147269998815318,
+      "fim_s": 3.6888772779998362,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "dataset.csv",
+      "inicio_s": 0.0005021689999011869,
+      "fim_s": 3.899444313999993,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "musica.mp3",
+      "inicio_s": 0.0003668290000859997,
+      "fim_s": 4.013975231000131,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "relatorio_anual.pdf",
+      "inicio_s": 0.00016024099977585138,
+      "fim_s": 4.154516510000121,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "video_aula.mp4",
+      "inicio_s": 0.00048426600005768705,
+      "fim_s": 4.158881631999975,
+      "situacao": "ok"
+    },
+    {
+      "arquivo": "foto_ferias.jpg",
+      "inicio_s": 0.00025690899974506465,
+      "fim_s": 4.468505318000098,
+      "situacao": "ok"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+ "semente": 2026,
+ "instancia": {
+  "n": 20,
+  "e": [
+   2,
+   6
+  ],
+  "x": [
+   9,
+   9
+  ],
+  "a": [
+   [
+    4,
+    8,
+    20,
+    20,
+    18,
+    14,
+    19,
+    18,
+    16,
+    19,
+    15,
+    8,
+    1,
+    20,
+    3,
+    4,
+    10,
+    4,
+    15,
+    1
+   ],
+   [
+    16,
+    11,
+    7,
+    13,
+    9,
+    12,
+    12,
+    13,
+    17,
+    3,
+    11,
+    3,
+    18,
+    18,
+    10,
+    10,
+    15,
+    5,
+    19,
+    10
+   ]
+  ],
+  "t": [
+   [
+    1,
+    6,
+    6,
+    8,
+    7,
+    2,
+    7,
+    10,
+    9,
+    8,
+    2,
+    7,
+    9,
+    10,
+    8,
+    7,
+    9,
+    5,
+    7
+   ],
+   [
+    10,
+    8,
+    9,
+    9,
+    1,
+    10,
+    4,
+    3,
+    1,
+    9,
+    2,
+    10,
+    7,
+    8,
+    3,
+    8,
+    4,
+    2,
+    8
+   ]
+  ]
+ },
+ "f_estrela": 192,
+ "rota": [
+  1,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "chamadas": {
+  "recursiva": 2097150,
+  "memoizada": 78
+ },
+ "tempo_s": {
+  "recursiva": 0.6776649219996216,
+  "memoizada": 5.790899967905716e-05,
+  "tabela": 3.2360000204789685e-05
+ },
+ "crescimento": [
+  {
+   "n": 1,
+   "recursiva_chamadas": 2,
+   "recursiva_s": 5.9690000853152014e-06,
+   "memoizada_chamadas": 2,
+   "memoizada_s": 7.437000022036955e-06,
+   "f": 15
+  },
+  {
+   "n": 2,
+   "recursiva_chamadas": 6,
+   "recursiva_s": 4.7339999582618475e-06,
+   "memoizada_chamadas": 6,
+   "memoizada_s": 7.108999852789566e-06,
+   "f": 23
+  },
+  {
+   "n": 3,
+   "recursiva_chamadas": 14,
+   "recursiva_s": 5.984000381431542e-06,
+   "memoizada_chamadas": 10,
+   "memoizada_s": 8.163000075001037e-06,
+   "f": 34
+  },
+  {
+   "n": 4,
+   "recursiva_chamadas": 30,
+   "recursiva_s": 9.654000223235926e-06,
+   "memoizada_chamadas": 14,
+   "memoizada_s": 8.01799978944473e-06,
+   "f": 47
+  },
+  {
+   "n": 5,
+   "recursiva_chamadas": 62,
+   "recursiva_s": 1.8411999917589128e-05,
+   "memoizada_chamadas": 18,
+   "memoizada_s": 9.950000276148785e-06,
+   "f": 56
+  },
+  {
+   "n": 6,
+   "recursiva_chamadas": 126,
+   "recursiva_s": 3.6035999983141664e-05,
+   "memoizada_chamadas": 22,
+   "memoizada_s": 1.0522000138735166e-05,
+   "f": 68
+  },
+  {
+   "n": 7,
+   "recursiva_chamadas": 254,
+   "recursiva_s": 7.14220000190835e-05,
+   "memoizada_chamadas": 26,
+   "memoizada_s": 1.1609000011958415e-05,
+   "f": 80
+  },
+  {
+   "n": 8,
+   "recursiva_chamadas": 510,
+   "recursiva_s": 0.00014366899995366111,
+   "memoizada_chamadas": 30,
+   "memoizada_s": 1.347699981124606e-05,
+   "f": 93
+  },
+  {
+   "n": 9,
+   "recursiva_chamadas": 1022,
+   "recursiva_s": 0.00031111099997360725,
+   "memoizada_chamadas": 34,
+   "memoizada_s": 1.9306000012875302e-05,
+   "f": 110
+  },
+  {
+   "n": 10,
+   "recursiva_chamadas": 2046,
+   "recursiva_s": 0.0005990219997329405,
+   "memoizada_chamadas": 38,
+   "memoizada_s": 1.718300018183072e-05,
+   "f": 113
+  },
+  {
+   "n": 11,
+   "recursiva_chamadas": 4094,
+   "recursiva_s": 0.00126838799997131,
+   "memoizada_chamadas": 42,
+   "memoizada_s": 2.4636000034661265e-05,
+   "f": 124
+  },
+  {
+   "n": 12,
+   "recursiva_chamadas": 8190,
+   "recursiva_s": 0.0024687019999873883,
+   "memoizada_chamadas": 46,
+   "memoizada_s": 2.4291000045195688e-05,
+   "f": 127
+  },
+  {
+   "n": 13,
+   "recursiva_chamadas": 16382,
+   "recursiva_s": 0.005309234999913315,
+   "memoizada_chamadas": 50,
+   "memoizada_s": 4.6271999963209964e-05,
+   "f": 135
+  },
+  {
+   "n": 14,
+   "recursiva_chamadas": 32766,
+   "recursiva_s": 0.01039324100020167,
+   "memoizada_chamadas": 54,
+   "memoizada_s": 4.307200015318813e-05,
+   "f": 155
+  },
+  {
+   "n": 15,
+   "recursiva_chamadas": 65534,
+   "recursiva_s": 0.020776979999936884,
+   "memoizada_chamadas": 58,
+   "memoizada_s": 4.4285000058152946e-05,
+   "f": 158
+  },
+  {
+   "n": 16,
+   "recursiva_chamadas": 131070,
+   "recursiva_s": 0.041473746999599825,
+   "memoizada_chamadas": 62,
+   "memoizada_s": 4.431100023793988e-05,
+   "f": 162
+  },
+  {
+   "n": 17,
+   "recursiva_chamadas": 262142,
+   "recursiva_s": 0.08142459400005464,
+   "memoizada_chamadas": 66,
+   "memoizada_s": 4.594300025928533e-05,
+   "f": 172
+  },
+  {
+   "n": 18,
+   "recursiva_chamadas": 524286,
+   "recursiva_s": 0.16709759300010774,
+   "memoizada_chamadas": 70,
+   "memoizada_s": 4.944700003761682e-05,
+   "f": 176
+  },
+  {
+   "n": 19,
+   "recursiva_chamadas": 1048574,
+   "recursiva_s": 0.3314758940000502,
+   "memoizada_chamadas": 74,
+   "memoizada_s": 0.00021164800000406103,
+   "f": 191
+  },
+  {
+   "n": 20,
+   "recursiva_chamadas": 2097150,
+   "recursiva_s": 0.6631674690002001,
+   "memoizada_chamadas": 78,
+   "memoizada_s": 5.4522000027645845e-05,
+   "f": 192
+  }
+ ],
+ "python": "3.15.2"
+}

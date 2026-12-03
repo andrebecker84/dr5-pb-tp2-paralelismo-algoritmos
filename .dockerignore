@@ -1,0 +1,3 @@
+# So o Dockerfile e o vimrc entram na imagem: o codigo e montado em /tp2.
+*
+!vimrc

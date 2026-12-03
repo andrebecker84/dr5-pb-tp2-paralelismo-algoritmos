@@ -1,0 +1,337 @@
+{
+  "duracao_s": 10.0,
+  "intervalo_s": 0.5,
+  "limite": 120,
+  "analise_s": [
+    0.2,
+    0.8
+  ],
+  "produzidas": 20,
+  "analisadas": 20,
+  "alertas": 6,
+  "total_s": 10.035544134999782,
+  "fila_vazia": true,
+  "python": "3.15.2",
+  "eventos": [
+    {
+      "tipo": "produzido",
+      "leitura": 1,
+      "valor": 151,
+      "t": 0.00021445899983518757,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 1,
+      "valor": 151,
+      "t": 0.2699657120001575,
+      "latencia": 0.26967455100020743,
+      "alerta": true,
+      "fila": 0
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 2,
+      "valor": 87,
+      "t": 0.5015719299999546,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 2,
+      "valor": 87,
+      "t": 0.9755647520000821,
+      "latencia": 0.4739220770002248,
+      "alerta": false,
+      "fila": 0
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 3,
+      "valor": 67,
+      "t": 1.0029531579998547,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 4,
+      "valor": 105,
+      "t": 1.5038304139998218,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 3,
+      "valor": 67,
+      "t": 1.6834176689999367,
+      "latencia": 0.6803785299998708,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 5,
+      "valor": 135,
+      "t": 2.0050612770000953,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 4,
+      "valor": 105,
+      "t": 2.2367139580001094,
+      "latencia": 0.732808426000247,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 6,
+      "valor": 138,
+      "t": 2.506392291999873,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 5,
+      "valor": 135,
+      "t": 2.940614989000096,
+      "latencia": 0.9354595949998838,
+      "alerta": true,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 7,
+      "valor": 58,
+      "t": 3.0070489959998667,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 6,
+      "valor": 138,
+      "t": 3.2187479589997565,
+      "latencia": 0.712281343000086,
+      "alerta": true,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 7,
+      "valor": 58,
+      "t": 3.4215277220000644,
+      "latencia": 0.41439440900012414,
+      "alerta": false,
+      "fila": 0
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 8,
+      "valor": 87,
+      "t": 3.5080520689998593,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 9,
+      "valor": 61,
+      "t": 4.009103951999805,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 8,
+      "valor": 87,
+      "t": 4.198750198999733,
+      "latencia": 0.6906262980000974,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 10,
+      "valor": 111,
+      "t": 4.5104840959998,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 9,
+      "valor": 61,
+      "t": 4.620344769999974,
+      "latencia": 0.6111632269999063,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 11,
+      "valor": 166,
+      "t": 5.012130485999933,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 10,
+      "valor": 111,
+      "t": 5.164861566000127,
+      "latencia": 0.6542982230002963,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 12,
+      "valor": 86,
+      "t": 5.514587311000014,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 11,
+      "valor": 166,
+      "t": 5.918539112999952,
+      "latencia": 0.9063376869999047,
+      "alerta": true,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 13,
+      "valor": 144,
+      "t": 6.0159971269999915,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 12,
+      "valor": 86,
+      "t": 6.494013859000006,
+      "latencia": 0.9793447259999084,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 14,
+      "valor": 71,
+      "t": 6.517350609999994,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 15,
+      "valor": 118,
+      "t": 7.018391516000065,
+      "fila": 2
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 13,
+      "valor": 144,
+      "t": 7.130930405000072,
+      "latencia": 1.1148573870000291,
+      "alerta": true,
+      "fila": 2
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 14,
+      "valor": 71,
+      "t": 7.458771148999858,
+      "latencia": 0.941338050000013,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 16,
+      "valor": 84,
+      "t": 7.519083422999756,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 15,
+      "valor": 118,
+      "t": 7.941996178999943,
+      "latencia": 0.9235307469998588,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 17,
+      "valor": 72,
+      "t": 8.02039673399986,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 16,
+      "valor": 84,
+      "t": 8.314195714000107,
+      "latencia": 0.7949638070003857,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 17,
+      "valor": 72,
+      "t": 8.51786293899977,
+      "latencia": 0.4973969699999543,
+      "alerta": false,
+      "fila": 0
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 18,
+      "valor": 44,
+      "t": 8.521184811999774,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 19,
+      "valor": 125,
+      "t": 9.022246076000101,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 18,
+      "valor": 44,
+      "t": 9.24090177700009,
+      "latencia": 0.71964716399998,
+      "alerta": false,
+      "fila": 1
+    },
+    {
+      "tipo": "produzido",
+      "leitura": 20,
+      "valor": 97,
+      "t": 9.52369464000003,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 19,
+      "valor": 125,
+      "t": 9.713256165000075,
+      "latencia": 0.6909413220000715,
+      "alerta": true,
+      "fila": 1
+    },
+    {
+      "tipo": "consumido",
+      "leitura": 20,
+      "valor": 97,
+      "t": 10.035486465999838,
+      "latencia": 0.5117222259996197,
+      "alerta": false,
+      "fila": 1
+    }
+  ]
+}

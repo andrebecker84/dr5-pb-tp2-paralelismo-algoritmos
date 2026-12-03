@@ -1,0 +1,12 @@
+{
+  "total": 5965,
+  "arquivos": 7,
+  "pastas": 5,
+  "profundidade": 3,
+  "por_pasta": {
+    "Documentos": 810,
+    "Imagens": 5150,
+    "README.txt": 5
+  },
+  "limite_recursao": 1000
+}
