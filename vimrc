@@ -10,5 +10,4 @@ set expandtab tabstop=4 shiftwidth=4 softtabstop=4
 set autoindent
 set encoding=utf-8
 set background=dark
-set colorcolumn=110
 autocmd FileType c setlocal tabstop=4 shiftwidth=4

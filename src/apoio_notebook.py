@@ -62,6 +62,12 @@ def milhar(n):
     return f'{n:,.0f}'.replace(',', '.')
 
 
+def cient(v):
+    """6.3e-13 -> 6,3 × 10⁻¹³"""
+    m, e = f'{v:.1e}'.split('e')
+    return f'{m} × 10'.replace('.', ',') + str(int(e)).translate(str.maketrans('-0123456789', '⁻⁰¹²³⁴⁵⁶⁷⁸⁹'))
+
+
 def seg(s):
     """Segundos em ms ou s, com virgula decimal."""
     txt = f'{s * 1000:.1f} ms' if s < 1 else f'{s:.3f} s'
@@ -141,7 +147,7 @@ def trecho(arquivo, inicio, fim):
 def _bloco(arquivo, inicio, fim, fonte):
     texto = html.escape(fonte)
     display(HTML(f'<div style="font-size:11px;color:#52514e;margin-top:4px">src/{arquivo} · linhas '
-                 f'{inicio}–{fim}</div><pre style="background:#0f172a;color:#e2e8f0;padding:12px 14px;'
+                 f'{inicio}–{fim}</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;'
                  f'border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">{texto}</pre>'))
 
 

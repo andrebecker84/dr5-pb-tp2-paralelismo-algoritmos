@@ -22,3 +22,4 @@ passo 'Exercicio 9 - brilho com OpenMP';        ./ex09_brilho resultados/ex09_br
 passo 'Exercicio 10 - produtor e consumidor';   python3 ex10_produtor_consumidor.py
 passo 'Exercicio 11 - linha de montagem (2)';   python3 ex11_linha_montagem.py
 passo 'Exercicio 12 - linha de montagem (3)';   python3 ex12_linha_montagem_3.py
+passo 'Desempenho dos exercicios 5 a 8';        python3 desempenho_5a8.py

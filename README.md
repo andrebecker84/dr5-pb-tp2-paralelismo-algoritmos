@@ -24,7 +24,7 @@
 
 <br/>
 
-<img src="evidencias/graficos/08_brilho_speedup.png" alt="Speedup do cálculo de pi e do ajuste de brilho em função do número de threads" width="860" />
+<img src="evidencias/graficos/12_brilho_speedup.png" alt="Speedup do cálculo de pi e do ajuste de brilho em função do número de threads" width="860" />
 
 <sub>O mesmo OpenMP em dois laços: o π é limitado pela CPU, o brilho pela memória.</sub>
 
@@ -138,7 +138,8 @@ Dentro do container:
 ```bash
 make && ./ex01_pi                  # um exercício em C
 python3 ex03_quicksort.py          # um exercício em Python
-./executar_todos.sh                # os doze, em sequência
+python3 desempenho_5a8.py          # medição dos exercícios 5 a 8
+./executar_todos.sh                # os doze e a medição, em sequência
 ```
 
 Os programas gravam em `src/resultados/`. A pasta `resultados/` da raiz guarda a execução usada no relatório.
@@ -178,7 +179,7 @@ da lógica e a análise de desempenho.
 ├── src/                          os doze exercícios, Makefile e scripts de execução
 ├── resultados/                   medições (CSV e JSON) e saídas em texto
 ├── evidencias/
-│   ├── telas/                    capturas do terminal (Figuras 1 a 28)
+│   ├── telas/                    capturas do terminal (Figuras 1 a 29)
 │   └── graficos/                 gráficos do notebook em PNG
 └── docs/                         página do relatório (GitHub Pages)
 ```
