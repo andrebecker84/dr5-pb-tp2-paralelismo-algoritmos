@@ -193,6 +193,7 @@ da lógica e a análise de desempenho.
 ## 📖 Referências
 
 - CHAPMAN, B.; JOST, G.; VAN DER PAS, R. *Using OpenMP*: portable shared memory parallel programming. Cambridge: MIT Press, 2008.
+- CORMEN, T. H.; LEISERSON, C. E.; RIVEST, R. L.; STEIN, C. *Algoritmos: teoria e prática*. Tradução da 2. ed. americana. Rio de Janeiro: Campus, 2002.
 - CORMEN, T. H.; LEISERSON, C. E.; RIVEST, R. L.; STEIN, C. *Algoritmos: teoria e prática*. Tradução da 3. ed. americana. Rio de Janeiro: Elsevier, 2012.
 - KNUTH, D. E. *The art of computer programming*: volume 3: sorting and searching. 2. ed. Reading: Addison-Wesley, 1998.
 - A lista completa está no fim do notebook.

@@ -4,7 +4,7 @@
 
     python3 ex11_linha_montagem.py [--semente N]
 
-Notacao (CORMEN et al., 2012, secao 15.1), linhas i = 1, 2 e estacoes j = 1..n:
+Notacao (CORMEN et al., 2002, secao 15.1), linhas i = 1, 2 e estacoes j = 1..n:
     e[i]    tempo de entrada na linha i          a[i][j] tempo de montagem na estacao S(i,j)
     x[i]    tempo de saida da linha i            t[i][j] tempo de transferencia para a OUTRA linha
                                                          depois da estacao S(i,j)  (j = 1..n-1)

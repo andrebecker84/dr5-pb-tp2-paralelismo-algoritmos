@@ -6,7 +6,7 @@
 
 A regua tem 2^n + 1 marcas, nas posicoes 0, 1, ..., 2^n. As pontas (0 e 2^n) nao tem traco. O
 ponto medio do intervalo recebe o traco mais longo, de comprimento n; os pontos medios das duas
-metades recebem n - 1; e assim por diante, ate os tracos de comprimento 1 (SEDGEWICK; WAYNE, 2011).
+metades recebem n - 1; e assim por diante, ate os tracos de comprimento 1 (SEDGEWICK, 1998, 5.2).
 
 regua(inicio, fim, n) imprime as marcas ESTRITAMENTE dentro de (inicio, fim):
     caso base     : n = 0, o intervalo nao tem marcas internas;
