@@ -55,8 +55,9 @@ divergência, prevalece o texto das cláusulas.
 
        · o código em src/: os doze exercícios (ex01_pi.c e ex09_brilho.c,
          em C com OpenMP, e os dez programas ex*.py, em Python), os scripts
-         de execução, o Makefile, os textos de entrada do editor e as funções
-         de apresentação do notebook;
+         de execução, o script de medição dos exercícios 5 a 8
+         (desempenho_5a8.py), o Makefile, os textos de entrada do editor e as
+         funções de apresentação do notebook;
        · o ambiente de execução: Dockerfile, vimrc e .dockerignore;
        · o notebook andre_becker_PB_TP2.ipynb, as telas do terminal em
          evidencias/ e os resultados das medições em resultados/;
@@ -249,9 +250,10 @@ O repositório NÃO versiona bibliotecas de terceiros: ele as usa por referênci
 Cada uma permanece sujeita à licença de seu respectivo detentor, que prevalece
 sobre os termos acima:
 
-  · Python e sua biblioteca padrão (asyncio, time, statistics, random, json,
-    os, gc, inspect), sob a Python Software Foundation License. Os dez
-    programas em Python usam apenas a biblioteca padrão.
+  · Python e sua biblioteca padrão (asyncio, base64, contextlib, csv, gc,
+    html, inspect, itertools, json, os, platform, random, re, statistics,
+    sys, time), sob a Python Software Foundation License. Os dez programas
+    em Python e o script de medição usam apenas a biblioteca padrão.
 
   · No container: a imagem oficial python:3.15-slim-trixie (Debian 13), sob as
     licenças de cada pacote que a compõe; GCC e a libgomp (OpenMP), sob a GPL

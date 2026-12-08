@@ -84,10 +84,10 @@ flowchart LR
 | 2 · downloads com asyncio | 4,47 s contra 31,7 s em sequência | tempo do maior download | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex2) |
 | 3 · QuickSort | 533 µs em N = 1.000 (pior caso: 15,4 ms) | O(N log N) médio, O(N²) no pior caso | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex3) |
 | 4 · QuickSelect | 78 µs em N = 1.000 (ordenar e indexar: 544 µs) | O(N) médio | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex4) |
-| 5 · lista duplamente encadeada | texto com ponteiros P e C | O(1) para ligar e desligar nós | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex5) |
-| 6 · editor de linhas | comandos I, E, D, L, C, S, A e F | O(n) para localizar a linha | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex6) |
-| 7 · tamanho das pastas | total 5.965, conferido sem recursão | O(itens) | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex7) |
-| 8 · régua | recursão de ordem n | O(2ⁿ) | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex8) |
+| 5 · lista duplamente encadeada | inserir e excluir no meio: 0,48 µs com 512.000 linhas (vetor: 158 µs) | O(1) para ligar e desligar nós | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex5) |
+| 6 · editor de linhas | comandos I, E, D, L, C, S, A e F. D e E no início: 8,9 µs com 64.000 linhas | O(n) para localizar a linha | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex6) |
+| 7 · tamanho das pastas | total 5.965, conferido sem recursão. 31 ms para 284.160 itens | O(itens) | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex7) |
+| 8 · régua | ordem 18: 262.143 marcas em 404 ms | O(2ⁿ) | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex8) |
 | 9 · brilho 10.000 × 10.000 | speedup 4,17× com 10 threads | limitado pela memória | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex9) |
 | 10 · produtor e consumidor | 20 leituras geradas e analisadas, 6 alertas | fila de 10 posições | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex10) |
 | 11 · linha de montagem (2 linhas) | tempo mínimo 192, de 2.097.150 para 78 chamadas | O(2ⁿ) → O(n) | [ver](https://andrebecker84.github.io/dr5-pb-tp2-paralelismo-algoritmos/#ex11) |
