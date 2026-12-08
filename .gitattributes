@@ -5,3 +5,7 @@
 *.png binary
 *.pdf binary
 *.docx binary
+
+# Barra "Languages" do GitHub: o notebook guarda gráficos e telas em base64 e somaria 98% do
+# repositório. Como documentação, ele sai da contagem e a barra mostra o código (Python, C, shell).
+*.ipynb linguist-documentation
