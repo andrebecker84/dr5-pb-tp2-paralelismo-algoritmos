@@ -14,7 +14,7 @@ Ideia (dividir e conquistar, Hoare, 1962):
 Escolhas desta implementacao:
   - particao de Lomuto (CORMEN et al., 2012, cap. 7), uma passada da esquerda para a direita;
   - pivo ALEATORIO: nenhuma entrada fixa (por exemplo, lista ja ordenada) provoca o pior caso de
-    forma sistematica, e o tempo esperado e O(N log N) para qualquer entrada;
+    forma sistematica; tempo esperado O(N log N) com chaves distintas (todas iguais: O(N^2));
   - recursao so na parte MENOR e laco na maior (eliminacao da recursao de cauda): a pilha de
     chamadas fica com profundidade O(log N) mesmo no pior caso.
 

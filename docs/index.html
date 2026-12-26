@@ -7796,7 +7796,7 @@ a.anchor-link {
 <!-- End of mermaid configuration --><style>body.jp-Notebook{max-width:1100px;margin:0 auto;padding:24px 28px 64px}.jp-InputPrompt,.jp-OutputPrompt{display:none}</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e931521e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6b5b1418">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7817,7 +7817,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=439eb313">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0bbb88d9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7835,7 +7835,7 @@ Docker</strong> (Figuras 1, 2, 28 e 29) e documentação com análise de desempe
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a58dec6b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2ee52658">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7855,10 +7855,9 @@ gravam as medições em <code>resultados/</code>.</p>
 </tr></table>
 <table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Item</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Valor</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Host</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Windows 11 Pro, Ubuntu 26.04 LTS no WSL2, Docker Engine 29.10</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Hardware</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Intel Core i9-12900H (6 núcleos P com 2 threads cada e 8 núcleos E, 20 threads lógicas). O WSL está limitado a <b>10 processadores</b> e 16 GB, e o container vê esses 10</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Imagem</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df"><code>python:3.15-slim-trixie</code> (Debian 13) + GCC 14.2 com OpenMP, make e vim 9.1. Usuário sem privilégios <code>aluno</code></td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Linguagens</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">C (OpenMP: exercícios 1 e 9) e Python 3.15.2 (os outros dez), só biblioteca padrão</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Medição</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df"><code>omp_get_wtime()</code> no C, <code>time.perf_counter_ns()</code> no Python, mediana de várias execuções</td></tr></tbody></table>
 <blockquote>
-<p>📌 <strong>Dockerfile.</strong> O enunciado cita um Dockerfile "fornecido pelo professor", que não veio no
-material do TP. Usei o <a href="https://github.com/andrebecker84/dr5-pb-tp2-paralelismo-algoritmos/blob/main/Dockerfile"><code>Dockerfile</code></a> do projeto, com o mínimo que os
-exercícios exigem: compilador C com OpenMP, Python e o vi (DOCKER INC., 2026). Se o Dockerfile da disciplina for outro,
-basta que ele tenha <code>gcc</code>, <code>libgomp</code> e <code>python3</code>: os programas não dependem de mais nada.</p>
+<p>📌 <strong>Dockerfile.</strong> O enunciado pede a execução num container Docker. O <a href="https://github.com/andrebecker84/dr5-pb-tp2-paralelismo-algoritmos/blob/main/Dockerfile"><code>Dockerfile</code></a>
+do projeto traz o mínimo que os exercícios exigem: compilador C com OpenMP, Python e o vi (DOCKER INC., 2026).
+Os programas não dependem de mais nada: em outra imagem, bastam <code>gcc</code>, <code>libgomp</code> e <code>python3</code>.</p>
 </blockquote>
 <blockquote>
 <p>📌 <strong>Como ler este notebook.</strong> Os números vêm de <code>resultados/</code>, gravados pelos programas na execução
@@ -7868,7 +7867,7 @@ que aparece nas figuras do terminal. As tabelas e os gráficos só leem esses ar
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=504e320d">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a248d3ee">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -7882,7 +7881,7 @@ que aparece nas figuras do terminal. As tabelas e os gráficos só leem esses ar
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=502d0cc4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e465794a">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -7895,7 +7894,7 @@ que aparece nas figuras do terminal. As tabelas e os gráficos só leem esses ar
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=18aebc31">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=9ffc759b">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -7909,7 +7908,7 @@ que aparece nas figuras do terminal. As tabelas e os gráficos só leem esses ar
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=074ca218">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=432f01f1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7928,7 +7927,7 @@ apresentação de Chapman, Jost e Van der Pas (2008).</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=f3add68a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=2fb7fcd1">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -7976,7 +7975,7 @@ static double pi_sem_reduction(long num_passos, double *segundos)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=517b6d08">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=2dfeca0c">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -7989,7 +7988,7 @@ static double pi_sem_reduction(long num_passos, double *segundos)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7818b30c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=ca56bbb4">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8002,7 +8001,7 @@ static double pi_sem_reduction(long num_passos, double *segundos)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=0de3191e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=bc3cb25a">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8021,7 +8020,7 @@ static double pi_sem_reduction(long num_passos, double *segundos)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=81f39cbd">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e02ca19d">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8041,7 +8040,7 @@ static double pi_sem_reduction(long num_passos, double *segundos)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=20d61a94">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9175563e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8080,7 +8079,7 @@ combina as 10 parciais no fim.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c4b497aa">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4d62be96">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8096,7 +8095,7 @@ concorrência para tarefas <strong>limitadas por I/O</strong>, sem threads nem l
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=3bfca979">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7b5453a9">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8160,7 +8159,7 @@ concorrência para tarefas <strong>limitadas por I/O</strong>, sem threads nem l
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7aeb72ff">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=186f3219">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8173,7 +8172,7 @@ concorrência para tarefas <strong>limitadas por I/O</strong>, sem threads nem l
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=13d5ddcf">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=f4092914">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8186,7 +8185,7 @@ concorrência para tarefas <strong>limitadas por I/O</strong>, sem threads nem l
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b6ea10ff">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=de2b8788">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8212,7 +8211,7 @@ concorrência para tarefas <strong>limitadas por I/O</strong>, sem threads nem l
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=39a48401">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0b724af1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8237,7 +8236,7 @@ semântica certa.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=048bbd52">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fce65f7c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8248,11 +8247,11 @@ semântica certa.</p>
 <h2 id="%F0%9F%94%80-4-%C2%B7-Exerc%C3%ADcio-3:-QuickSort">🔀 4 · Exercício 3: QuickSort<a class="anchor-link" href="#%F0%9F%94%80-4-%C2%B7-Exerc%C3%ADcio-3:-QuickSort">¶</a></h2><h3 id="Implementa%C3%A7%C3%A3o">Implementação<a class="anchor-link" href="#Implementa%C3%A7%C3%A3o">¶</a></h3><p>QuickSort é <strong>dividir e conquistar</strong> (HOARE, 1962). Escolhe um <strong>pivô</strong>, <strong>particiona</strong> a lista
 (menores ou iguais à esquerda, maiores à direita, pivô na posição final) e ordena as duas partes
 recursivamente. Não há etapa de combinação. As decisões da implementação:</p>
-<table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Decisão</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Motivo</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Partição de Lomuto (CORMEN et al., 2012, cap. 7)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">uma passada da esquerda para a direita, com invariante simples de provar</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Pivô <b>aleatório</b></td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">nenhuma entrada fixa (por exemplo, lista já ordenada) leva sistematicamente ao pior caso. O tempo <b>esperado</b> é O(N log N) para qualquer entrada</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Recursão na parte <b>menor</b> e laço na maior</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">cada chamada recursiva recebe no máximo metade dos elementos, então a pilha tem profundidade ≤ log₂ N, mesmo no pior caso</td></tr></tbody></table>
+<table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Decisão</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Motivo</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Partição de Lomuto (CORMEN et al., 2012, cap. 7)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">uma passada da esquerda para a direita, com invariante simples de provar</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Pivô <b>aleatório</b></td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">nenhuma entrada fixa (por exemplo, lista já ordenada) leva sistematicamente ao pior caso. O tempo <b>esperado</b> é O(N log N) em qualquer ordem inicial, <b>desde que as chaves sejam distintas</b> (ou com poucas repetições)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Recursão na parte <b>menor</b> e laço na maior</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">cada chamada recursiva recebe no máximo metade dos elementos, então a pilha tem profundidade ≤ log₂ N, mesmo no pior caso</td></tr></tbody></table>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=8980e235">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=fc49db26">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8304,13 +8303,15 @@ recursivamente. Não há etapa de combinação. As decisões da implementação:
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=203d075a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=32f27fda">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="a-%C2%B7-An%C3%A1lise-de-complexidade">a · Análise de complexidade<a class="anchor-link" href="#a-%C2%B7-An%C3%A1lise-de-complexidade">¶</a></h3><p><strong>Partição.</strong> O laço <code>for j in range(ini, fim)</code> compara cada elemento com o pivô uma única vez:
+<h3 id="a-%C2%B7-An%C3%A1lise-de-complexidade">a · Análise de complexidade<a class="anchor-link" href="#a-%C2%B7-An%C3%A1lise-de-complexidade">¶</a></h3><p><strong>Premissas.</strong> A análise do caso médio supõe <strong>chaves distintas</strong> e pivô sorteado de modo uniforme. O modelo
+de custo conta comparações entre elementos. O efeito das chaves repetidas é tratado à parte, abaixo.</p>
+<p><strong>Partição.</strong> O laço <code>for j in range(ini, fim)</code> compara cada elemento com o pivô uma única vez:
 uma partição de n elementos faz <strong>n − 1 comparações</strong>, Θ(n).</p>
 <p><strong>Melhor caso.</strong> O pivô cai sempre no meio. Duas metades de n/2:</p>
 <p>$$T(n) = 2\,T(n/2) + \Theta(n) \;\Rightarrow\; T(n) = \Theta(n \log n)$$</p>
@@ -8318,15 +8319,24 @@ uma partição de n elementos faz <strong>n − 1 comparações</strong>, Θ(n).
 por nível).</p>
 <p><strong>Pior caso.</strong> O pivô é sempre o menor ou o maior. Uma parte fica vazia e a outra com n − 1:</p>
 <p>$$T(n) = T(n-1) + \Theta(n) \;\Rightarrow\; T(n) = \sum_{k=1}^{n} \Theta(k) = \Theta(n^2), \qquad C(n) = \frac{n(n-1)}{2} \text{ comparações}$$</p>
-<p>Com pivô fixo no último elemento, isso acontece com a lista <strong>já ordenada</strong>. Com pivô aleatório, a
-probabilidade de escolher mal em todos os níveis é desprezível.</p>
+<p>Com pivô fixo no último elemento, isso acontece com a lista <strong>já ordenada</strong>. Com pivô aleatório e chaves
+distintas, a probabilidade de escolher mal em todos os níveis é desprezível.</p>
 <p><strong>Caso médio (pivô aleatório).</strong> Cada posição final do pivô é igualmente provável:</p>
 <p>$$C(n) = (n - 1) + \frac{1}{n}\sum_{k=0}^{n-1}\big[C(k) + C(n-1-k)\big] \;\Rightarrow\; C(n) = 2(n+1)H_n - 4n \approx 1{,}39\, n \log_2 n$$</p>
 <p>com Hₙ = 1 + 1/2 + … + 1/n ≈ ln n (KNUTH, 1998). O QuickSort médio faz só 39% mais comparações que o
 mínimo teórico de qualquer ordenação por comparação (log₂ n! ≈ n log₂ n).</p>
+<p><strong>Elementos repetidos.</strong> O pivô aleatório não protege contra chaves iguais. A partição de Lomuto manda
+todo elemento <strong>igual</strong> ao pivô para a esquerda (<code>a[j] &lt;= pivo</code>). Se todas as chaves são iguais, a direita
+fica sempre vazia e o custo é <strong>Θ(n²)</strong>, qualquer que seja o pivô. Com só v valores diferentes, cada valor
+forma um grupo de cerca de n/v iguais, e o custo tem um termo da ordem de n²/v. Contagem de comparações
+medida para n = 1.000 (média de 21 listas):</p>
+<table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Valores diferentes na lista</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Comparações medidas</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">praticamente todos distintos (sorteio entre 0 e 1.000.000)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">10.859</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">100 valores</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">13.111</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">10 valores</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">53.761</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">1 valor (todos iguais)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">499.500 = n(n − 1)/2</td></tr></tbody></table>
+<p>A correção clássica é a partição em <strong>três vias</strong> (menores, iguais, maiores), que tira os iguais da
+recursão (SEDGEWICK, 1998, seção 7.6). Os testes do item b usam números sorteados entre 0 e 1.000.000, em que as repetições são raras,
+e por isso seguem a análise de chaves distintas.</p>
 <p><strong>Espaço.</strong> In-place: O(1) além da pilha. A pilha tem O(log n) quadros, garantidos pela recursão na
 parte menor.</p>
-<table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Caso</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Comparações</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Tempo</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Pilha</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Melhor</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">≈ n log₂ n</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n log n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(log n)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Médio (pivô aleatório)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">2(n+1)Hₙ − 4n ≈ 1,39 n log₂ n</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n log n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(log n)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Pior (pivô fixo, lista ordenada)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">n(n − 1)/2</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n²)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1) com o laço na parte maior</td></tr></tbody></table>
+<table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Caso</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Comparações</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Tempo</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Pilha</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Melhor</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">≈ n log₂ n</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n log n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(log n)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Médio (pivô aleatório, chaves distintas)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">2(n+1)Hₙ − 4n ≈ 1,39 n log₂ n</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n log n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(log n)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Pior (pivô fixo e lista ordenada, ou todas as chaves iguais)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">n(n − 1)/2</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n²)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1) com o laço na parte maior</td></tr></tbody></table>
 <h3 id="b-%C2%B7-Testes-de-25-a-1.000-elementos">b · Testes de 25 a 1.000 elementos<a class="anchor-link" href="#b-%C2%B7-Testes-de-25-a-1.000-elementos">¶</a></h3><p>Para cada N = 25, 50, …, 1.000 (40 tamanhos) o programa ordena <strong>101 listas aleatórias
 novas</strong> e registra a <strong>mediana</strong> do tempo. As rodadas são intercaladas (cada rodada passa por todos os
 tamanhos), para que uma lentidão passageira da máquina não caia toda num tamanho só. Cada execução é
@@ -8336,7 +8346,7 @@ lista já ordenada.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=40a677fb">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=6a01e53b">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8349,7 +8359,7 @@ lista já ordenada.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=c3faf099">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=3eeba8e0">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8362,7 +8372,7 @@ lista já ordenada.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=9c0bbe59">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7c0d79e1">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8384,7 +8394,7 @@ Inclinação log-log   : 1.055  (N log N nesta faixa ≈ 1,1; N² = 2)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=18ef9a5c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=94d36dff">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8416,7 +8426,7 @@ Inclinação log-log   : 1.055  (N log N nesta faixa ≈ 1,1; N² = 2)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=eb7a9e73">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3c0ca074">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8438,7 +8448,8 @@ comparações porque cada comparação vem com um custo constante de laço e tro
 <p><strong>Pior caso (Gráfico 4).</strong> Com pivô fixo numa lista ordenada, cada partição separa só o pivô. São
 exatamente N(N−1)/2 = 499.500 comparações para N = 1.000 e
 15,4 ms, cerca de 29×
-o caso médio. O pivô aleatório é o que garante o O(N log N) <strong>esperado</strong> para qualquer entrada.</p>
+o caso médio. O pivô aleatório é o que garante o O(N log N) <strong>esperado</strong> em qualquer
+ordem inicial, com chaves distintas.</p>
 <p><strong>Ruído.</strong> São tempos de dezenas a centenas de microssegundos, sensíveis ao agendador do sistema e à
 troca entre núcleos P e E. A mediana de 101 execuções em rodadas intercaladas deixa a
 curva lisa.</p>
@@ -8447,7 +8458,7 @@ curva lisa.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=58c5b53c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2efdbee8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8462,7 +8473,7 @@ vira um laço, sem pilha.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=5926c27c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=1dcad4ad">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8493,7 +8504,7 @@ vira um laço, sem pilha.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=40a04e42">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9f785db4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8503,6 +8514,8 @@ vira um laço, sem pilha.</p>
 <p><strong>Melhor caso.</strong> O primeiro pivô já é o k-ésimo: n − 1 comparações, Θ(n).</p>
 <p><strong>Pior caso.</strong> O pivô é sempre um extremo e o trecho encolhe de um em um:
 T(n) = T(n − 1) + Θ(n) = <strong>Θ(n²)</strong>.</p>
+<p><strong>Premissa.</strong> Como no QuickSort, a análise do caso médio supõe <strong>chaves distintas</strong>. A partição é a mesma,
+então com todas as chaves iguais o trecho também encolhe de um em um e o custo volta a Θ(n²).</p>
 <p><strong>Caso médio (pivô aleatório).</strong> Com pivô aleatório o trecho cai, em média, para no máximo 3/4 do
 tamanho a cada passo (o pivô cai no meio central com probabilidade 1/2):</p>
 <p>$$E[T(n)] \le E[T(3n/4)] + \Theta(n) \;\Rightarrow\; E[T(n)] \le \Theta(n)\big(1 + \tfrac{3}{4} + (\tfrac{3}{4})^2 + \cdots\big) = 4\,\Theta(n) = \Theta(n)$$</p>
@@ -8511,14 +8524,14 @@ sobre k uniforme é <strong>≈ 3n</strong>, e o pior k (a mediana) dá ≈ 3,39
 somatório: o QuickSort trabalha nos <strong>dois</strong> lados e soma n em cada um dos log n níveis
 (n log n). O QuickSelect segue <strong>um</strong> lado e soma uma série geométrica, limitada por uma constante
 vezes n.</p>
-<table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Caso</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Comparações</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Tempo</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Espaço</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Melhor</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">n − 1</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Médio (pivô aleatório, k aleatório)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">≈ 3n</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Pior</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">n(n − 1)/2</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n²)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1)</td></tr></tbody></table>
+<table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Caso</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Comparações</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Tempo</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Espaço</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Melhor</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">n − 1</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Médio (pivô aleatório, k aleatório, chaves distintas)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">≈ 3n</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1)</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Pior</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">n(n − 1)/2</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(n²)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(1)</td></tr></tbody></table>
 <h3 id="b-%C2%B7-Testes-de-25-a-1.000-elementos">b · Testes de 25 a 1.000 elementos<a class="anchor-link" href="#b-%C2%B7-Testes-de-25-a-1.000-elementos">¶</a></h3><p>Para cada N: <strong>301 listas aleatórias</strong>, cada uma com uma posição k sorteada, e registro
 da mediana do tempo. Cada resposta é conferida contra <code>sorted(lista)[k]</code>. Nas mesmas listas foi medido
 o caminho ingênuo de ordenar com o QuickSort do exercício 3 e indexar.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e0834dc1">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7393cd8b">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8531,7 +8544,7 @@ o caminho ingênuo de ordenar com o QuickSort do exercício 3 e indexar.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=1bfb1c48">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7961b24e">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8544,7 +8557,7 @@ o caminho ingênuo de ordenar com o QuickSort do exercício 3 e indexar.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=38cb2fd5">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=c4f325f4">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8566,7 +8579,7 @@ Inclinação log-log (N &gt;= 225): 0.896  (O(N) = 1)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=6653fd0b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=332df925">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8598,7 +8611,7 @@ Inclinação log-log (N &gt;= 225): 0.896  (O(N) = 1)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=dc5585d1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b1c7bd01">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8624,7 +8637,7 @@ trabalho depende de k e da sorte dos pivôs, e a mediana de 301 listas absorve i
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=04afe425">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c3c2c35">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8644,7 +8657,7 @@ mesmas linhas, <code>no.prox.ant is no</code> para todo nó, <code>P.ant</code> 
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=cf8d54ef">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=ac062b7c">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8730,7 +8743,7 @@ mesmas linhas, <code>no.prox.ant is no</code> para todo nó, <code>P.ant</code> 
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=95616b03">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=5e148bd2">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8743,7 +8756,7 @@ mesmas linhas, <code>no.prox.ant is no</code> para todo nó, <code>P.ant</code> 
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=4aafaddf">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=88394025">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8757,7 +8770,7 @@ mesmas linhas, <code>no.prox.ant is no</code> para todo nó, <code>P.ant</code> 
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=47cfc29d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8ad42ec0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8769,7 +8782,7 @@ mesmas linhas, <code>no.prox.ant is no</code> para todo nó, <code>P.ant</code> 
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=64c19e76">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e9b3f5f2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8787,7 +8800,7 @@ torna possível subir, excluir sem guardar o anterior e buscar a partir da ponta
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=1cdc0a1c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7ee6e602">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8807,7 +8820,7 @@ torna possível subir, excluir sem guardar o anterior e buscar a partir da ponta
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c7c0a73b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b075d16c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8826,7 +8839,7 @@ maior e cresce com N. É por isso que o editor guarda a linha corrente.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=baa11890">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f6bbaa56">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8842,7 +8855,7 @@ corrente aparece no prompt e marcada com <code>&gt;</code> na listagem.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=5adf4960">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=9776e122">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8907,9 +8920,81 @@ corrente aparece no prompt e marcada com <code>&gt;</code> na listagem.</p>
         return f'{self.texto.excluir(i, f)} linha(s) excluida(s)'</pre>
 </div>
 </div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex06_editor.py · linhas 99–102</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">    def duplicar(self, params):
+        i, f, p = inteiros(params, 3, 3, 'D')
+        self.texto.duplicar(i, f, p)
+        return f'bloco {i}-{f} duplicado depois da linha {p}'</pre>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=fe77cef0">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex06_editor.py · linhas 104–112</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">    def listar(self, params):
+        nums = inteiros(params, 0, 2, 'L')
+        if not nums:
+            print(self.texto.listar())
+            return None
+        i, f = (nums * 2)[:2]
+        self.texto._checar_intervalo(i, f)
+        print(self.texto.listar(i, f))
+        return None</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex06_editor.py · linhas 114–125</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">    def carregar(self, params):
+        if not params or not params[0]:
+            raise ErroComando('C: informe o arquivo')
+        arquivo = params[0]
+        (n,) = inteiros(params[1:], 0, 1, 'C') or [self.corrente]
+        try:
+            with open(arquivo, encoding='utf-8') as f:
+                linhas = f.read().splitlines()
+        except OSError as e:
+            raise ErroComando(f'C: nao foi possivel ler {arquivo}: {e.strerror}') from None
+        self.texto.inserir_linhas(n, linhas)
+        return f'{len(linhas)} linha(s) de {arquivo} carregada(s) depois da linha {n}'</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex06_editor.py · linhas 127–141</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">    def salvar(self, params):
+        if not params or not params[0]:
+            raise ErroComando('S: informe o arquivo')
+        arquivo = params[0]
+        nums = inteiros(params[1:], 0, 2, 'S')
+        if len(nums) == 1:
+            raise ErroComando('S: informe as duas linhas (i,f) ou nenhuma')
+        i, f = nums or [1, len(self.texto)]
+        linhas = self.texto.linhas(i, f) if len(self.texto) else []
+        try:
+            with open(arquivo, 'w', encoding='utf-8') as saida:
+                saida.write('\n'.join(linhas) + ('\n' if linhas else ''))
+        except OSError as e:
+            raise ErroComando(f'S: nao foi possivel gravar {arquivo}: {e.strerror}') from None
+        return f'{len(linhas)} linha(s) salva(s) em {arquivo}'</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex06_editor.py · linhas 143–149</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">    def alterar(self, params):
+        (n,) = inteiros(params, 0, 1, 'A') or [self.corrente]
+        atual = self.texto.no(n).texto
+        print(f'{n:&gt;5}: {atual}')
+        novo = ler('novo : ')
+        self.texto.alterar(n, novo if novo else atual)
+        return f'linha {n} alterada' if novo else f'linha {n} mantida'</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=1247aa02">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8922,7 +9007,7 @@ corrente aparece no prompt e marcada com <code>&gt;</code> na listagem.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b2eba58a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b0523e76">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8935,7 +9020,7 @@ corrente aparece no prompt e marcada com <code>&gt;</code> na listagem.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=ed9c3c87">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e2beeca1">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8948,7 +9033,7 @@ corrente aparece no prompt e marcada com <code>&gt;</code> na listagem.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b057abc2">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=6787c9ca">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8975,7 +9060,7 @@ dizem-nos,
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a4d521a6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=d210bf10">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -8995,7 +9080,7 @@ dizem-nos,
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d18b5688">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=474f3db0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9019,7 +9104,7 @@ usa para refazer o exercício sem digitação.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e5466d39">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ae78a6ac">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9037,7 +9122,7 @@ arquivos. <code>tamanho_total</code> segue a definição recursiva do problema:<
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=da12f01f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=487d8b83">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9072,7 +9157,7 @@ arquivos. <code>tamanho_total</code> segue a definição recursiva do problema:<
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a040fcf1">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=fad680be">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9085,7 +9170,7 @@ arquivos. <code>tamanho_total</code> segue a definição recursiva do problema:<
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=3cd78ff8">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=cffc4a78">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9098,7 +9183,7 @@ arquivos. <code>tamanho_total</code> segue a definição recursiva do problema:<
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=711bddbe">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=292c1455">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9118,7 +9203,7 @@ arquivos. <code>tamanho_total</code> segue a definição recursiva do problema:<
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=132a229c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=63132c5d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9145,7 +9230,7 @@ segura. Para o exercício, a recursiva expressa a definição do problema direta
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=825ed458">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0ba54ef4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9165,7 +9250,7 @@ n. Por isso as marcas saem na ordem das posições, de 0 a 2ⁿ, sem ordenar nad
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b6f44cb7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e8595499">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9196,7 +9281,7 @@ n. Por isso as marcas saem na ordem das posições, de 0 a 2ⁿ, sem ordenar nad
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=71df0d65">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=64427fed">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9209,7 +9294,7 @@ n. Por isso as marcas saem na ordem das posições, de 0 a 2ⁿ, sem ordenar nad
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=c8941ec9">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=ad7b6673">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9222,7 +9307,7 @@ n. Por isso as marcas saem na ordem das posições, de 0 a 2ⁿ, sem ordenar nad
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=4b861bd5">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=9d57dc30">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9241,7 +9326,7 @@ n. Por isso as marcas saem na ordem das posições, de 0 a 2ⁿ, sem ordenar nad
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b06f8b67">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a3534ee9">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9261,7 +9346,7 @@ n. Por isso as marcas saem na ordem das posições, de 0 a 2ⁿ, sem ordenar nad
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=96e8a39d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=94e0d2d2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9284,7 +9369,7 @@ traços de comprimento k.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0d0cfaa0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bcf9867d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9296,7 +9381,7 @@ traços de comprimento k.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e658eba4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=aa618a3b">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9331,7 +9416,7 @@ static void brilho_paralelo(int **origem, int **destino, int n, int brilho)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a3941326">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=5f39ec6d">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9344,7 +9429,7 @@ static void brilho_paralelo(int **origem, int **destino, int n, int brilho)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=8f48893a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b1bdd3d4">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9357,7 +9442,7 @@ static void brilho_paralelo(int **origem, int **destino, int n, int brilho)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=046037cf">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=2e524326">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9383,7 +9468,7 @@ static void brilho_paralelo(int **origem, int **destino, int n, int brilho)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=306661e1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2e3f415d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9412,7 +9497,7 @@ matriz pode ser <code>shared</code>, e só os índices precisam ser <code>privat
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=603c492d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=51def645">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9427,7 +9512,7 @@ duas esperas sem semáforos (PYTHON SOFTWARE FOUNDATION, 2026).</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=1a57f342">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=fa58b3bb">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9483,7 +9568,7 @@ duas esperas sem semáforos (PYTHON SOFTWARE FOUNDATION, 2026).</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=cb9cdc9c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=3f60db92">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9496,7 +9581,7 @@ duas esperas sem semáforos (PYTHON SOFTWARE FOUNDATION, 2026).</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=15370f39">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a7fee8d1">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9509,7 +9594,7 @@ duas esperas sem semáforos (PYTHON SOFTWARE FOUNDATION, 2026).</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a236cb80">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=dc2b5b61">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9535,7 +9620,7 @@ duas esperas sem semáforos (PYTHON SOFTWARE FOUNDATION, 2026).</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a7f4d624">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=79e7a490">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9563,7 +9648,7 @@ duas terminaram, e o resumo confirma 0 tarefas pendentes.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d0094201">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=02027f27">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9587,7 +9672,7 @@ bruta sobre todas as 2ⁿ rotas.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=d6285d3c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=ce73a082">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9615,6 +9700,47 @@ bruta sobre todas as 2ⁿ rotas.</p>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex11_linha_montagem.py · linhas 95–101</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">def resolver_recursiva(inst):
+    n, x = inst['n'], inst['x']
+    candidatos = []
+    for i in (0, 1):
+        tempo, rota = f_recursiva(inst, i, n - 1)
+        candidatos.append((tempo + x[i], rota))
+    return min(candidatos, key=lambda c: c[0])</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex11_linha_montagem.py · linhas 105–128</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">def resolver_memoizada(inst):
+    """Mesma recorrencia, com memo[(i, j)] guardando cada subproblema ja resolvido."""
+    e, a, t, x, n = inst['e'], inst['a'], inst['t'], inst['x'], inst['n']
+    memo = {}
+
+    def f(i, j):
+        global chamadas
+        chamadas += 1
+        if (i, j) in memo:
+            return memo[(i, j)]
+        if j == 0:
+            r = (e[i] + a[i][0], (i,))
+        else:
+            outra = 1 - i
+            mt, mr = f(i, j - 1)
+            tt, tr = f(outra, j - 1)
+            mt += a[i][j]
+            tt += t[outra][j - 1] + a[i][j]
+            r = (mt, mr + (i,)) if mt &lt;= tt else (tt, tr + (i,))
+        memo[(i, j)] = r
+        return r
+
+    fins = [f(i, n - 1) for i in (0, 1)]
+    return min(((fins[i][0] + x[i], fins[i][1]) for i in (0, 1)), key=lambda c: c[0])</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <div style="font-size:11px;color:#52514e;margin-top:4px">src/ex11_linha_montagem.py · linhas 132–149</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">def resolver_tabela(inst):
     """FASTEST-WAY: preenche f[i][j] coluna a coluna; l[i][j] = linha usada na estacao j-1."""
     e, a, t, x, n = inst['e'], inst['a'], inst['t'], inst['x'], inst['n']
@@ -9637,7 +9763,7 @@ bruta sobre todas as 2ⁿ rotas.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e65135c0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=04811af1">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9650,7 +9776,7 @@ bruta sobre todas as 2ⁿ rotas.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=b6d737d7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=2fe38c1f">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9663,7 +9789,7 @@ bruta sobre todas as 2ⁿ rotas.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=0fb15291">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=af475657">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9689,7 +9815,7 @@ bruta sobre todas as 2ⁿ rotas.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=65af2a83">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=797e1a9c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9716,7 +9842,7 @@ estação a mais dobra o trabalho), e as da memoizada ficam quase rentes ao eixo
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d0490a56">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6cad9c9f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9738,11 +9864,19 @@ programa confere que, com L = 2, ele dá o mesmo resultado do exercício 11 em 1
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=af9e1c19">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=a0ce3692">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex12_linha_montagem_3.py · linhas 53–55</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">def transf(inst, k, i, j):
+    """Custo de ir da linha k para a linha i depois da estacao j (0 se continua na mesma linha)."""
+    return 0 if k == i else inst['t'][k][i][j]</pre>
+</div>
+</div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
@@ -9759,6 +9893,41 @@ programa confere que, com L = 2, ele dá o mesmo resultado do exercício 11 em 1
         if melhor is None or tempo &lt; melhor[0]:
             melhor = (tempo, rota)
     return melhor[0] + inst['a'][i][j], melhor[1] + (i,)</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex12_linha_montagem_3.py · linhas 84–87</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">def resolver_recursiva(inst):
+    n, x = inst['n'], inst['x']
+    return min(((lambda r: (r[0] + x[i], r[1]))(f_recursiva(inst, i, n - 1)) for i in range(len(x))),
+               key=lambda c: c[0])</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div style="font-size:11px;color:#52514e;margin-top:4px">src/ex12_linha_montagem_3.py · linhas 90–110</div><pre style="font-family:Consolas,Menlo,monospace;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:8px;font-size:12px;line-height:1.45;overflow-x:auto">def resolver_memoizada(inst):
+    n, x, linhas = inst['n'], inst['x'], len(inst['x'])
+    memo = {}
+
+    def f(i, j):
+        global chamadas
+        chamadas += 1
+        if (i, j) not in memo:
+            if j == 0:
+                memo[(i, j)] = (inst['e'][i] + inst['a'][i][0], (i,))
+            else:
+                candidatos = []
+                for k in range(linhas):
+                    tempo, rota = f(k, j - 1)
+                    candidatos.append((tempo + transf(inst, k, i, j - 1), rota))
+                tempo, rota = min(candidatos, key=lambda c: c[0])
+                memo[(i, j)] = (tempo + inst['a'][i][j], rota + (i,))
+        return memo[(i, j)]
+
+    fins = [f(i, n - 1) for i in range(linhas)]
+    return min(((fins[i][0] + x[i], fins[i][1]) for i in range(linhas)), key=lambda c: c[0])</pre>
 </div>
 </div>
 <div class="jp-OutputArea-child">
@@ -9785,7 +9954,7 @@ programa confere que, com L = 2, ele dá o mesmo resultado do exercício 11 em 1
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=7b377095">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=81e3697d">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9798,7 +9967,7 @@ programa confere que, com L = 2, ele dá o mesmo resultado do exercício 11 em 1
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=38ed9609">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=e9dda090">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9811,7 +9980,7 @@ programa confere que, com L = 2, ele dá o mesmo resultado do exercício 11 em 1
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=6c3f710c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=9070a0ed">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9837,7 +10006,7 @@ programa confere que, com L = 2, ele dá o mesmo resultado do exercício 11 em 1
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8673b167">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=84c6afee">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9866,7 +10035,7 @@ difícil, e memoizá-la é o que a torna utilizável.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c04d33c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b99e16bf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9877,7 +10046,7 @@ funções dos programas e mede cada uma com entradas crescentes (Gráficos 7, 8,
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=10cbdf63">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=11acc51a">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9891,7 +10060,7 @@ funções dos programas e mede cada uma com entradas crescentes (Gráficos 7, 8,
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e8c4d0f1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5ea1e55a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9903,7 +10072,7 @@ exercício 6. São esses arquivos que as tabelas e os gráficos deste notebook l
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=937f6690">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell celltag_hide-input" id="cell-id=4d25e59a">
 <div class="jp-Cell-outputWrapper">
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
@@ -9917,7 +10086,7 @@ exercício 6. São esses arquivos que as tabelas e os gráficos deste notebook l
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=38693825">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e1842a29">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9925,12 +10094,12 @@ exercício 6. São esses arquivos que as tabelas e os gráficos deste notebook l
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p align="right"><sub><a href="#sumario">⬆ voltar ao sumário</a></sub></p>
 <p><a id="comparativo"></a></p>
-<h2 id="%E2%9A%96%EF%B8%8F-14-%C2%B7-Teoria-%C3%97-pr%C3%A1tica:-quadro-comparativo">⚖️ 14 · Teoria × prática: quadro comparativo<a class="anchor-link" href="#%E2%9A%96%EF%B8%8F-14-%C2%B7-Teoria-%C3%97-pr%C3%A1tica:-quadro-comparativo">¶</a></h2><table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Exercício</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Teoria</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Observado</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Confere?</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">1 · π OpenMP</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">speedup ≤ p (laço limitado pela CPU)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">3,82× com 4 threads, 5,74× com 10</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">1 · sem <code>reduction</code></td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">condição de corrida</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">π = 0,399 (errado)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">2 · asyncio</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">total ≈ max(tᵢ), não Σ tᵢ</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">4,47 s × soma de 31,7 s</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">3 · QuickSort</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(N log N) médio, 2(N+1)Hₙ − 4N comparações</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">razão t/(N log N) constante, 10.859 comparações em N = 1.000</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">3 · pior caso</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(N²), N(N−1)/2 comparações</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">499.500 comparações, 15,4 ms</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">4 · QuickSelect</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(N) médio, ≈ 3N comparações</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">tempo linear, ≈ 3 comparações por elemento</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">5 e 6 · lista dupla</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">inserir, excluir, mover em O(1)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">operações religam só vizinhos e os invariantes conferem</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">7 · pastas</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(I) tempo, O(h) pilha</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">total 5965 (soma conferida), RecursionError com 5.000 níveis</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">8 · régua</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(2ⁿ), 2^(n−k) traços de comprimento k</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">17 marcas para n = 4, contagens conferidas</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">9 · brilho OpenMP</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">limitado pela banda de memória</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">4,17× com 10 threads, ≈ 36 GB/s</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">10 · produtor/consumidor</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">FIFO, nada perdido, parada limpa</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">20 produzidas = 20 analisadas, 0 tarefas pendentes</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">11 · linha (2)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">recursiva Θ(2ⁿ), PD Θ(n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">2.097.150 × 78 chamadas</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">12 · linha (3)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">recursiva Θ(3ⁿ), PD Θ(L²n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">≈ 43 min × 0,44 ms</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr></tbody></table>
+<h2 id="%E2%9A%96%EF%B8%8F-14-%C2%B7-Teoria-%C3%97-pr%C3%A1tica:-quadro-comparativo">⚖️ 14 · Teoria × prática: quadro comparativo<a class="anchor-link" href="#%E2%9A%96%EF%B8%8F-14-%C2%B7-Teoria-%C3%97-pr%C3%A1tica:-quadro-comparativo">¶</a></h2><table style="margin-left:0;margin-right:auto;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Exercício</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Teoria</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Observado</th><th style="text-align:left;padding:7px 12px;background:#1E3A8A;color:#fff">Confere?</th></tr></thead><tbody><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">1 · π OpenMP</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">speedup ≤ p (laço limitado pela CPU)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">3,82× com 4 threads, 5,74× com 10</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">1 · sem <code>reduction</code></td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">condição de corrida</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">π = 0,399 (errado)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">2 · asyncio</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">total ≈ max(tᵢ), não Σ tᵢ</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">4,47 s × soma de 31,7 s</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">3 · QuickSort</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(N log N) médio com chaves distintas, 2(N+1)Hₙ − 4N comparações</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">razão t/(N log N) constante, 10.859 comparações em N = 1.000</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">3 · pior caso</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(N²), N(N−1)/2 comparações</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">499.500 comparações, 15,4 ms</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">4 · QuickSelect</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(N) médio com chaves distintas, ≈ 3N comparações</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">tempo linear, ≈ 3 comparações por elemento</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">5 e 6 · lista dupla</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">inserir, excluir, mover em O(1) no pior caso, dada a referência ao nó</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">operações religam só vizinhos e os invariantes conferem</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">7 · pastas</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">O(I) tempo, O(h) pilha</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">total 5965 (soma conferida), RecursionError com 5.000 níveis</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">8 · régua</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">Θ(2ⁿ), 2^(n−k) traços de comprimento k</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">17 marcas para n = 4, contagens conferidas</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">9 · brilho OpenMP</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">limitado pela banda de memória</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">4,17× com 10 threads, ≈ 36 GB/s</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">10 · produtor/consumidor</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">FIFO, nada perdido, parada limpa</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">20 produzidas = 20 analisadas, 0 tarefas pendentes</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">11 · linha (2)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">recursiva Θ(2ⁿ), PD Θ(n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">2.097.150 × 78 chamadas</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr><tr><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">12 · linha (3)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">recursiva Θ(3ⁿ), PD Θ(L²n)</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">≈ 43 min × 0,44 ms</td><td style="text-align:left;padding:6px 12px;border-bottom:1px solid #e4e3df">✅</td></tr></tbody></table>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8b9535ac">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=08b17e49">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9960,7 +10129,7 @@ três.</li>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c38a6f90">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3762b200">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
